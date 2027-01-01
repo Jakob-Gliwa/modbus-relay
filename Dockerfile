@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM lukemathwalker/cargo-chef:0.1.78-rust-1.100.0-alpine@sha256:3dc65f92f830cadaa78d29ddcc8e23a22c5d6785f7758afdf50eba4e88238966 AS chef
+FROM lukemathwalker/cargo-chef:0.1.79-rust-1.101.0-alpine@sha256:87d3dc6d487cc380fd0ea652fada0a1d9debd5805f300143a2e1baf855b6caa8 AS chef
 WORKDIR /build
 
 FROM chef AS planner
